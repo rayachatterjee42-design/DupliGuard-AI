@@ -5,7 +5,7 @@
 An interactive web application designed to identify potential duplicate CRM accounts and support account management decisions.
 
 ### Live Demo
-[Open DupliGuard-AI](https://crm-duplicate-detection.netlify.app/)
+[Open DupliGuard-AI](https://dupliguard.netlify.app/)
 
 ### Project Details
 - **Category:** CRM / Sales Operations
